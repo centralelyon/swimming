@@ -1,4 +1,4 @@
-# Swimming Research
+# 🏊‍♀️ Swimming Research
 
 Contact: [romain.vuillemot@ec-lyon.fr](mailto:romain.vuillemot@ec-lyon.fr)
 
@@ -6,17 +6,16 @@ Contact: [romain.vuillemot@ec-lyon.fr](mailto:romain.vuillemot@ec-lyon.fr)
 
 Swimming research at [Centrale Lyon](https://github.com/centralelyon/) on the analysis of videos of elite swimming races in competition. We developed and relseased serveral tools that were built for the 2024 Paris Olympics and funded by [ANR NePTUNE](https://anr.fr/ProjetIA-19-STHP-0004) and [CNRS](https://www.cnrs.fr/).
 
-See also the [Table Tennis Research](https://centralelyon.github.io/table-tennis/) that was conducted during the same period at Centrale Lyon.
+See also the 🏓 [Table Tennis Research](https://centralelyon.github.io/table-tennis/) that was conducted during the same period at Centrale Lyon.
 
-## Data
+## 📊 Data
 
 [SwimTrack Dataset](https://github.com/centralelyon/swimtrack/) which is a dataset of annotated videos of elite swimming races
-
 
 [SportsVideo](https://github.com/centralelyon/sportsvideo) a follow-up of SwimTrack Dataset with more videos and annotations (swimming and table tennis).
 
 
-## Code
+## ⚙️ Code
 
 [Aquanalysis](https://github.com/centralelyon/aquanalysis): Analyze annotations from Aquanote.
 
@@ -33,8 +32,7 @@ See also the [Table Tennis Research](https://centralelyon.github.io/table-tennis
 [sports_field_registration](https://github.com/njacquelin/sports_field_registration) for registering sports fields (swimming pool, football field, etc.) in videos.
 
 
-
-## Tools
+## 🚀 Tools
 
 The main tool we developed is [Aquanote](https://github.com/centralelyon/aquanote) an open-source annotation tool for race swimming videos (using one or multiple static cameras). The tool allows to annotate the position of swimmers, their strokes, and other events (turns, finishes, etc.) in the videos. It also allows to visualize the annotations and to export them in various formats for further analysis.
 
